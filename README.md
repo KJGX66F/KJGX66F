@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./avatar.jpg" width="100" alt="科技共享" />
-
 ## 科技共享
 
 ### 把复杂工具，做成纯小白一键就能用的免费软件
