@@ -35,6 +35,7 @@
 | 🎯 自己提取家宽住宅节点 | **[家宽猎手](https://github.com/KJGX66F/HomeIPHunter)**（电脑 + 安卓） |
 | ⚡ WARP 优选、配置生成与多客户端转换 | **[WARP 优选工具](https://github.com/KJGX66F/usque-custom-pro)** |
 | 🔍 查 IP 纯净度、位置、住宅还是机房 | **[IP检测](https://ip-go.com)**（打开自动测，手机电脑都能用） |
+| 🛠️ 节点链接转 Clash 配置、订阅合并改名 | **[配置小助手](https://clash.99688988.xyz)**（打开就能用，手机电脑都能用） |
 
 ### 📏 我做工具的三条规矩
 
